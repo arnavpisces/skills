@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{PRODUCT}} | Product guide</title>
+<link rel="stylesheet" href="magazine.css">
+</head>
+<body data-brand="{{PRODUCT}}" data-edition="Issue 01">
+<!-- Replace the bracketed copy, plan new spreads and add art before publishing. -->
+<section class="page black" id="cover" data-title="{{PRODUCT}}">
+  <img class="coverart" src="Art/cover.png" alt="[[Describe the cover]]">
+  <div class="c cover-head">
+    <div class="row mono"><span>[[Audience]]</span><span>[[Edition]]</span></div>
+    <h1 class="mast" data-fit="732">{{PRODUCT}}</h1>
+    <div class="row mono line"><span>Product guide</span><span>[[Cover teasers]]</span></div>
+  </div>
+  <div class="c cover-tail">
+    <h2 class="gold" data-fit="704">[[Cover question]]</h2>
+    <p>[[Why this question matters]]</p>
+  </div>
+</section>
+<section class="page" id="contents" data-title="Contents" data-head="Product guide" data-sec="Contents">
+  <div class="c feature">
+    <h2 style="font-size:120px">Contents</h2>
+    <nav class="menu" aria-label="Chapters"></nav>
+  </div>
+</section>
+<section class="page" id="opening" data-title="[[Opening story]]" data-teaser="[[Reader payoff]]" data-sec="Overview" data-preview>
+  <img class="art" style="height:460px" src="Art/opening.png" alt="[[Opening image]]">
+  <div class="c" style="top:496px">
+    <span class="tag red">[[Department]]</span>
+    <h2 class="display">[[The central <i>question</i>]]</h2>
+    <p class="lead" style="margin:18px 0 24px">[[An interesting situation with two plausible interpretations.]]</p>
+    <div class="cols line">
+      <div><p>[[Who this is for and what the product does.]]</p></div>
+      <div><p>[[Show the first decision and where a reader can make it.]]</p></div>
+    </div>
+  </div>
+</section>
+<section class="page blue opener" id="story" data-title="[[Feature title]]" data-teaser="[[Chapter promise]]" data-sec="[[Department]]" data-preview>
+  <img class="art" src="Art/feature.png" alt="[[Feature image]]">
+  <div class="c story">
+    <span class="tag gold">[[Chapter label]]</span>
+    <h2>[[Short active headline]]</h2>
+    <p class="lead">[[Show what changes for the person using this feature.]]</p>
+    <div class="cols line">
+      <div><p>[[What the reader does.]]</p></div>
+      <div><p>[[What the system does next and why that matters.]]</p></div>
+    </div>
+  </div>
+</section>
+<section class="page" id="detail" data-title="[[Worked example]]" data-head="[[Department]]" data-sec="[[Feature]]">
+  <div class="c feature">
+    <h2 class="display">[[A precise <i>question</i>]]</h2>
+    <p class="lead">[[Set the scope and introduce a concrete example.]]</p>
+    <figure>
+      <img class="screen" src="Screens/detail.png" alt="[[Describe evidence shown]]">
+      <figcaption class="fignote"><span>[[Figure and location]]</span><span>[[Data provenance]]</span></figcaption>
+    </figure>
+    <div class="cols line">
+      <div><h4>[[Interpret it.]]</h4><p>[[What to read in the figure.]]</p></div>
+      <div><h4>[[Act on it.]]</h4><p>[[Next action, caveat or follow-up.]]</p></div>
+    </div>
+  </div>
+</section>
+<section class="page ice" id="directory" data-title="[[Practical starting points]]" data-head="Quick start" data-sec="Directory" data-teaser="[[What a reader can do here.]]">
+  <div class="c feature">
+    <h2>[[Action headline]]</h2>
+    <p class="lead">[[First step and access conditions.]]</p>
+    <div class="dir">
+      <a href="[[Verified destination]]"><h4>[[Action]]</h4><p>[[Task, scope and outcome]]</p></a>
+      <div><h4>[[Role or tool]]</h4><p>[[Useful next step]]</p></div>
+    </div>
+  </div>
+</section>
+<section class="page black" id="resolution" data-title="[[Answer to the opening question]]">
+  <img class="coverart" src="Art/closing.png" alt="[[Closing scene]]">
+  <div class="c" style="top:54px">
+    <span class="tag">[[Closing note]]</span>
+    <h2 class="display">[[Resolve the story.]]</h2>
+    <p class="lead" style="max-width:560px;margin-top:24px">[[The observation or decision that settles it.]]</p>
+  </div>
+</section>
+<section class="page black" id="back" data-title="[[Back cover]]">
+  <img class="coverart" src="Art/back.png" alt="[[Back cover]]">
+  <div class="c row mono" style="top:40px"><a href="#contents">Contents ↖</a><span>[[Edition]]</span></div>
+  <div class="c" style="bottom:64px;text-align:center"><a class="lead" href="[[Verified destination]]">[[Next action]] ↗</a></div>
+</section>
+<script src="reader.js"></script>
+</body></html>

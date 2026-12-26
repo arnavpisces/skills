@@ -8,6 +8,7 @@ A growing collection of agent skills I've built from tasks that were useful in p
 | --- | --- |
 | [Android TV Tune-up](skills/android-tv-tuneup/SKILL.md) | Discover an Android or Google TV on local Wi-Fi, connect through authorized ADB, inspect CPU, RAM, app storage and background activity, and recommend reversible cleanup. Includes a read-only diagnostic collector and guidance for verifying changes after a reboot. |
 | [Create Flowchart](skills/create-flowchart/SKILL.md) | Create reproducible D2 flowcharts with readable source and rendered SVGs, deliberate branching, professional colors, embedded fonts, and visual checks for clipping and routing. Includes a Google Sans variable-font bold helper. |
+| [Product Magazine](skills/product-magazine/SKILL.md) | Turn a product name, repository, or brief into an illustrated guide with a cover, feature spreads, and verified workflows. Includes a linked PDF, offline reader, visual preview, and editable source. |
 | [Record Demo](skills/record-demo/SKILL.md) | Create or revise narrated product demos using real browser recordings, natural narration, deliberate cursor and scroll motion, optional animated intros, and verified video exports. Includes a capture runtime, offline tests, and workflow references. |
 
 ### Android TV Tune-up
@@ -57,6 +58,24 @@ Show success, rejection, and retry branches, and deliver the D2 source and SVG.
 
 Requirements: the D2 CLI (or Go for the documented fallback), an ELK-capable D2 installation for routed branches, and `agent-browser` for visual verification. Custom fonts require their TTF files and licenses. The optional Google Sans bold helper uses Bash, ripgrep (`rg`), and Perl.
 
+### Product Magazine
+
+Start with a product name. The skill looks for a matching project and reference material, then builds the issue around a question a reader needs to answer.
+
+- Check product claims against the available code, documentation, and interface.
+- Plan facing pages, commission original cover art, and pair feature stories with real product views. Label any sample data.
+- Set the copy in Instrument Serif with condensed headlines and a retro masthead. The kit includes five font families and their licenses.
+- Build a bookmarked PDF and a self-contained HTML reader with spread navigation and zoomable product images.
+- Check page boundaries, links, and navigation across desktop, tablet, and phone layouts. Review the rendered pages and keep the editable source for the next issue.
+
+Try this from a product workspace, replacing the example name with your own.
+
+```text
+$product-magazine Paper & Ink
+```
+
+The build uses Python 3 with pypdf 6, pypdfium2, and Pillow, plus Node.js with Playwright, sharp, and Chrome or Chromium. The skill can use image generation for original artwork or work with supplied images.
+
 ### Record Demo
 
 Built from recording and revising narrated product walkthroughs: pairing spoken claims with real UI actions, keeping motion deliberate, and preserving approved footage and narration during focused revisions.
@@ -92,6 +111,9 @@ https://github.com/arnavpisces/skills/tree/main/skills/android-tv-tuneup
 Use $skill-installer to install create-flowchart from
 https://github.com/arnavpisces/skills/tree/main/skills/create-flowchart
 
+Use $skill-installer to install product-magazine from
+https://github.com/arnavpisces/skills/tree/main/skills/product-magazine
+
 Use $skill-installer to install record-demo from
 https://github.com/arnavpisces/skills/tree/main/skills/record-demo
 ```
@@ -121,6 +143,23 @@ skills/
     │   │   └── openai.yaml
     │   └── scripts/
     │       └── enable_google_sans_bold.sh
+    ├── product-magazine/
+    │   ├── SKILL.md
+    │   ├── agents/
+    │   │   └── openai.yaml
+    │   ├── assets/
+    │   │   └── issue/
+    │   │       ├── Fonts/
+    │   │       ├── Guide.html
+    │   │       ├── build.py
+    │   │       ├── magazine.css
+    │   │       ├── reader.js
+    │   │       └── render.cjs
+    │   ├── references/
+    │   │   ├── direction.md
+    │   │   └── production.md
+    │   └── scripts/
+    │       └── issue.py
     └── record-demo/
         ├── SKILL.md
         ├── agents/
